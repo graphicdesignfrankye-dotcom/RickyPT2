@@ -1,0 +1,8 @@
+{
+  "name": "ricky PT - Personal Trainer Hub",
+  "description": "Sistema di gestione e prenotazione per ricky PT con calendario condiviso e sincronizzazione AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
